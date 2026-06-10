@@ -1,0 +1,13 @@
+/Users/josemachava/Downloads/cardisk-clean/cardisk-core/src/main/java/io/wolke/cardisk/annotation/Cardisk.java
+/Users/josemachava/Downloads/cardisk-clean/cardisk-core/src/main/java/io/wolke/cardisk/annotation/Screen.java
+/Users/josemachava/Downloads/cardisk-clean/cardisk-core/src/main/java/io/wolke/cardisk/context/CardiskContext.java
+/Users/josemachava/Downloads/cardisk-clean/cardisk-core/src/main/java/io/wolke/cardisk/engine/CardiskEngine.java
+/Users/josemachava/Downloads/cardisk-clean/cardisk-core/src/main/java/io/wolke/cardisk/engine/CardiskEntrypoint.java
+/Users/josemachava/Downloads/cardisk-clean/cardisk-core/src/main/java/io/wolke/cardisk/model/EndScreen.java
+/Users/josemachava/Downloads/cardisk-clean/cardisk-core/src/main/java/io/wolke/cardisk/model/InputScreen.java
+/Users/josemachava/Downloads/cardisk-clean/cardisk-core/src/main/java/io/wolke/cardisk/model/Menu.java
+/Users/josemachava/Downloads/cardisk-clean/cardisk-core/src/main/java/io/wolke/cardisk/model/UssdResult.java
+/Users/josemachava/Downloads/cardisk-clean/cardisk-core/src/main/java/io/wolke/cardisk/session/SessionData.java
+/Users/josemachava/Downloads/cardisk-clean/cardisk-core/src/main/java/io/wolke/cardisk/session/SessionStore.java
+/Users/josemachava/Downloads/cardisk-clean/cardisk-core/src/main/java/io/wolke/cardisk/xml/UssdRequest.java
+/Users/josemachava/Downloads/cardisk-clean/cardisk-core/src/main/java/io/wolke/cardisk/xml/UssdResponse.java
