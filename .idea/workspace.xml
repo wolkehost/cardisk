@@ -4,14 +4,47 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="601fe49d-36c1-4b68-94de-db38640cc005" name="Changes" comment="" />
+    <list default="true" id="601fe49d-36c1-4b68-94de-db38640cc005" name="Changes" comment="Getting started">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-core/src/main/java/io/wolke/cardisk/annotation/Cardisk.java" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-core/src/main/java/io/wolke/cardisk/annotation/Cardisk.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-core/src/main/java/io/wolke/cardisk/engine/CardiskEngine.java" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-core/src/main/java/io/wolke/cardisk/engine/CardiskEngine.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-core/target/build-analytics-event.json" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-core/target/build-analytics-event.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-core/target/cardisk-core-1.0.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-core/target/cardisk-core-1.0.0.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-core/target/classes/META-INF/jandex.idx" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-core/target/classes/META-INF/jandex.idx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-core/target/classes/io/wolke/cardisk/annotation/Cardisk.class" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-core/target/classes/io/wolke/cardisk/annotation/Cardisk.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-core/target/classes/io/wolke/cardisk/engine/CardiskEngine$RouteEntry.class" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-core/target/classes/io/wolke/cardisk/engine/CardiskEngine$RouteEntry.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-core/target/classes/io/wolke/cardisk/engine/CardiskEngine.class" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-core/target/classes/io/wolke/cardisk/engine/CardiskEngine.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-core/target/quarkus-app/app/cardisk-core-1.0.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-core/target/quarkus-app/app/cardisk-core-1.0.0.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-core/target/quarkus-app/quarkus-run.jar" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-core/target/quarkus-app/quarkus-run.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-core/target/quarkus-app/quarkus/generated-bytecode.jar" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-core/target/quarkus-app/quarkus/generated-bytecode.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-core/target/quarkus-app/quarkus/quarkus-application.dat" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-core/target/quarkus-app/quarkus/quarkus-application.dat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-core/target/quarkus-app/quarkus/transformed-bytecode.jar" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-core/target/quarkus-app/quarkus/transformed-bytecode.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-core/target/quarkus-artifact.properties" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-core/target/quarkus-artifact.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-sample/src/main/java/io/wolke/sample/AccountService.java" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-sample/src/main/java/io/wolke/sample/AccountService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-sample/src/main/java/io/wolke/sample/BankingApp.java" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-sample/src/main/java/io/wolke/sample/BankingApp.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-sample/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-sample/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-sample/target/build-analytics-event.json" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-sample/target/build-analytics-event.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-sample/target/build-metrics.json" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-sample/target/build-metrics.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-sample/target/cardisk-sample-dev.jar" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-sample/target/cardisk-sample-dev.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-sample/target/classes/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-sample/target/classes/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-sample/target/classes/io/wolke/sample/AccountService.class" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-sample/target/classes/io/wolke/sample/AccountService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cardisk-sample/target/classes/io/wolke/sample/BankingApp.class" beforeDir="false" afterPath="$PROJECT_DIR$/cardisk-sample/target/classes/io/wolke/sample/BankingApp.class" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="25" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4,
@@ -22,20 +55,21 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/Users/josemachava/Downloads/cardisk-clean",
-    "nodejs_package_manager_path": "npm",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/josemachava/Downloads/cardisk-clean&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Quarkus.cardisk-core">
     <configuration name="cardisk-core" type="QuarkusRunConfigurationType" factoryName="Quarkus" nameIsGenerated="true">
       <module name="cardisk-core" />
@@ -121,11 +155,24 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1781104061084</updated>
-      <workItem from="1781104062217" duration="2169000" />
+      <workItem from="1781104062217" duration="9387000" />
     </task>
+    <task id="LOCAL-00001" summary="Getting started">
+      <option name="closed" value="true" />
+      <created>1781106324811</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1781106324813</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Getting started" />
+    <option name="LAST_COMMIT_MESSAGE" value="Getting started" />
   </component>
 </project>

@@ -1,6 +1,9 @@
 package io.wolke.sample;
 
 import jakarta.enterprise.context.ApplicationScoped;
+import io.wolke.cardisk.annotation.Cardisk;
+import io.wolke.cardisk.annotation.Screen;
+import io.wolke.cardisk.model.Menu;
 
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;

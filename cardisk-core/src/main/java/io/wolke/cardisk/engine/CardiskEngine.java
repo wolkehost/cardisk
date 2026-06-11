@@ -11,9 +11,12 @@ import io.wolke.cardisk.session.SessionData;
 import io.wolke.cardisk.session.SessionStore;
 import io.wolke.cardisk.xml.UssdRequest;
 import io.wolke.cardisk.xml.UssdResponse;
+import jakarta.annotation.PostConstruct;
 import jakarta.enterprise.context.ApplicationScoped;
+import jakarta.enterprise.context.spi.CreationalContext;
 import jakarta.enterprise.inject.Any;
-import jakarta.enterprise.inject.Instance;
+import jakarta.enterprise.inject.spi.Bean;
+import jakarta.enterprise.inject.spi.BeanManager;
 import jakarta.inject.Inject;
 
 import java.lang.reflect.Method;
@@ -51,11 +54,18 @@ public class CardiskEngine {
     SessionStore sessionStore;
 
     @Inject
-    public void init(@Any Instance<Object> beans) {
-        for (Object bean : beans) {
-            Class<?> clazz = bean.getClass();
-            if (hasCardiskAnnotation(clazz)) {
-                registerScreens(bean, clazz);
+    BeanManager beanManager;
+
+    @PostConstruct
+    void init() {
+        for (Bean<?> bean : beanManager.getBeans(Object.class, Any.Literal.INSTANCE)) {
+            Class<?> beanClass = bean.getBeanClass();
+            if (beanClass.isAnnotationPresent(Cardisk.class)) {
+                @SuppressWarnings("unchecked")
+                Bean<Object> typedBean = (Bean<Object>) bean;
+                CreationalContext<Object> ctx = beanManager.createCreationalContext(typedBean);
+                Object instance = beanManager.getReference(typedBean, beanClass, ctx);
+                registerScreens(instance, beanClass);
             }
         }
 
